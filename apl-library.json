@@ -1,20 +1,20 @@
 {
-  "name": "valiqor",
-  "package": "valiqor",
-  "version": "1.0.0",
-  "title": "مكتبة valiqor للغة APL",
-  "description": "مكتبة valiqor للغة APL. كلمات عربية للغة APL تلف حزمة valiqor.",
-  "entry": "valiqor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "valiqor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "valiqor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-valiqor"
+ "name": "valiqor",
+ "package": "valiqor",
+ "version": "1.0.0",
+ "title": "مكتبة valiqor للغة APL",
+ "description": "تتبّع أعطال تطبيقات النماذج اللغوية وتحليلها بأسماء عربية: الآثار والتقييم.",
+ "entry": "valiqor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "valiqor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "valiqor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-valiqor"
 }
